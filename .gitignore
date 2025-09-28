@@ -1,0 +1,11 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+
+# The actual configuration file with your secrets
+config.py
+
+# Any and all data output files
+*.csv
